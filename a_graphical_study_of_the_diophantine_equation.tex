@@ -1,0 +1,143 @@
+\documentclass[12pt, a4paper]{article}
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{fontspec}
+\usepackage[english]{babel}
+\babelfont{rm}{Noto Serif}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+
+\title{A Graphical Study of the Diophantine Equation $x^n + y^n = z^n$}
+\author{
+    K. Babu Joseph\thanks{Dept. of Physics, Cochin University of Science \& Technology, Kochi-682022, India}
+    \and
+    Ninan Sajeeth Philip\thanks{Dept. of Physics, St. Thomas College, Kozhenchery, Kerala, India}
+}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A graphical study of the Diophantine equation, $x^n + y^n = z^n$, is carried out by rewriting it in the trigonometric form $\cos^n\theta + \sin^n\theta = 1$ ($0 < \theta < \pi/2$). We find that positive integer solutions exist only for $n \le 2$. That there are no such solutions for $n > 2$, is Fermat's Last Theorem. The graphical approach, though not deductive, nor inductive in a mathematical sense, might bring the theorem within the reach of even high school students.
+\end{abstract}
+
+\section*{Introduction}
+
+An algebraic equation, typically of the form:
+\begin{equation}
+x^n + y^n = z^n,
+\end{equation}
+which may have positive integer solutions, is called a Diophantine equation, in honour of the Greek mathematician, Diophantus of Alexandria, who discussed this type of equations in his remarkable treatise, \textit{Arithmetica}. It is believed to have consisted of 13 books, of which only 10 survive today across Greek or Arabic manuscripts with no overlap between them. The remaining 3 books are thought to be completely lost.
+
+The books were translated into Latin by the French mathematician and poet, Claude Gaspar Bachet de Meziriac (1581--1638). Pierre de Fermat (1601--1665), a French magistrate and polymath, wrote in the margin of a page of his copy of \textit{Arithmetica} that equation (1) has no positive integer solutions of $n > 2$. He made the following comment also: ``I have discovered a truly marvellous proof of this, which the margin is too narrow to contain''. The ensuing four centuries witnessed a flurry of activity in formulating a proof of what came to be known as Fermat's Last Theorem (FLT). The logic that inspired Fermat to claim that he had a simple or trivial proof of the truth of FLT was never revealed. Exactly after 358 years, Andrew Wiles, a British mathematician of the Mathematical Institute, Oxford University, announced his discovery of a rigorous proof of FLT in 1993, and presented it in final form in 1995\cite{wiles1995}. Gabriel Lam\'{e} (1795--1870) dealt with the particular case $n = 7$\cite{beck1969}.
+
+Wiles's proof makes ample use of advanced mathematical tools such as elliptic curves and the modularity theorem. In 2008, one of the present authors (KBJ) and Vinod Kumar\cite{kumar2008} discussed FLT in the wider context of topological fields. The modest pedagogical aim of the present work has two parts: (1) to theoretically argue that positive rational solutions exist only for $n \le 2$ and (2) to buttress this result by a graphical investigation for different values of $n$. We point out that positive integer solutions for $n = 2$, correspond to Pythagorean triples familiar from elementary geometry.
+
+\section*{Theory}
+
+We assume that $x, y, z$ are positive integers such that $0 < x < y < z$. Introducing an angle parameter $\theta$ such that ($0 < \theta < \frac{\pi}{2}$),
+\begin{equation}
+\frac{x}{z} = \cos\theta \quad , \quad \frac{y}{z} = \sin\theta
+\end{equation}
+Equation (1) now takes the form
+\begin{equation}
+\cos^n\theta + \sin^n\theta = 1
+\end{equation}
+
+\subsection*{Part 1}
+
+For consistency with standard trigonometry, the linearly independent functions $\cos\theta$ and $\sin\theta$ herein introduced should satisfy the too well known identity
+\begin{equation}
+\cos^2\theta + \sin^2\theta = 1
+\end{equation}
+From (3) and (4) we have
+\begin{equation}
+\cos^n\theta + \sin^n\theta = \cos^2\theta + \sin^2\theta
+\end{equation}
+We argue, on the basis of the linear independence of $\cos\theta$ and $\sin\theta$, that eqn (5) implies that
+\begin{subequations}
+\begin{align}
+\cos^n\theta &= \cos^2\theta \tag{6a} \\
+\sin^n\theta &= \sin^2\theta \tag{6b}
+\end{align}
+\end{subequations}
+The last two equations together imply that
+\[
+n = 2.
+\]
+Hence the eq. (3) doesn't hold for $n > 2$. A milder way of putting this is that there are no positive integer solutions of (1) for $n > 2$.
+
+\subsection*{Part 2}
+\begin{figure}[ht]
+    \centering
+    \IfFileExists{fig1.jpg}{
+        \includegraphics[width=0.8\textwidth]{fig1.jpg}
+    }{
+        \fbox{\parbox{0.8\textwidth}{\centering\vspace{2cm}\textit{[Placeholder: fig1.png not found]}\vspace{2cm}}}%
+    }
+    \caption{Plot of $\cos^n\theta + \sin^n\theta$ versus $\theta$ for values of $n$ up to 17.}
+    \label{fig:1}
+\end{figure}
+
+\begin{figure}[ht]
+    \centering
+    \IfFileExists{fig2.jpg}{
+        \includegraphics[width=0.8\textwidth]{fig2.jpg}
+    }{
+        \fbox{\parbox{0.8\textwidth}{\centering\vspace{2cm}\textit{[Placeholder: fig2.png not found]}\vspace{2cm}}}%
+    }
+    \caption{Plot of $\cos^n\theta + \sin^n\theta$ versus $\theta$ for large values of $n$ ($n = 100, 500, 10000$).}
+    \label{fig:2}
+\end{figure}
+A graphical study of eq. (3) was also undertaken for a large set of values of $n$ including $2, 3, 4, 5, \dots, 17, \dots$. The eq. (3) is seen to hold only for $n = 2$ as indicated by a line parallel to the $\theta$-axis. Along the vertical, values of the lhs of the eq. (3) are plotted.
+
+The curves show some interesting features such as periodicity or quasiperiodicity and existence of flat minima. The investigation is a direct proof of eq. (3) for $n = 2$.
+
+Reverting to the $x, y, z$-notation, it follows that
+\begin{equation}
+x^2 + y^2 = z^2
+\end{equation}
+which is Pythagoras theorem. The positive integer solutions of eq. (7) are the well known Pythagorean triples.
+
+Two sets of curves are plotted separately in Figs. (1) and (2) with Fig. (1) representing the case of $n$ up to 17 and Fig. (2) representing the [cases] of $n$ such as 100, 500 and 10,000.
+
+\begin{figure}[ht]
+    \centering
+    \IfFileExists{fig2.jpg}{
+        \includegraphics[width=0.8\textwidth]{fig3.jpg}
+    }{
+        \fbox{\parbox{0.8\textwidth}{\centering\vspace{2cm}\textit{[Placeholder: fig3.png not found]}\vspace{2cm}}}%
+    }
+    \caption{Plot of $\cos^n\theta + \sin^n\theta$ versus $\theta$ for large values of $n$ ($n = 100, 500, 10000$).}
+    \label{fig:3}
+\end{figure}
+
+The Diophantine equation
+\begin{equation}
+x^n - y^n = z^n \tag{8}
+\end{equation}
+is just an alternative way of considering the eq (1). However, if we adopt a similar procedure as above, then we land up with the identity:
+\begin{equation}
+\cosh^n x - \sinh^n x = 1 \tag{9}
+\end{equation}
+which holds only if $n = 2$, as is clear from the second set of graphs (Fig: \ref{fig:3}).
+
+\section*{Acknowledgement}
+
+One of us (KBJ) wishes to thank his former collaborator Dr P. B. Vinod Kumar for several discussions on FLT.
+
+\begin{thebibliography}{9}
+
+\bibitem{wiles1995}
+Andrew Wiles, \textit{Annals of Mathematics}, second series, 141(3), 443--551 (1995).
+
+\bibitem{beck1969}
+Anatole Beck, Michael N. Bleicher, and Donald W. Crowe, \textit{Excursions into Mathematics}, (The Millennium Edition), p. 440, The Universities Press, 1969.
+
+\bibitem{kumar2008}
+P. B. Vinod Kumar and K. Babu Joseph, \textit{Fermat's Last Theorem on Topological Fields}, arXiv:0802.2439 (math), 2008.
+
+\end{thebibliography}
+
+\end{document}
